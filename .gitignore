@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/build/
+**/.gradle/
+**/local.properties
+*.user
+*.keystore
+*.jks
+work/
+outputs/
+dist/
+/OmnexDeck.exe
+/platform-tools/
+
+.kotlin/
+OmnexDeck.update.exe
+spotify.bin
