@@ -134,4 +134,4 @@ Daha fazlası: [güncel durum](PROJECT-STATUS.md) · [API](docs/studio-api.md) �
 
 ## Lisans
 
-© 2026 akingurel. Tüm hakları saklıdır. Omnex Deck’in özgün kodu, belgeleri ve görsel varlıkları için [kullanım koşulları](LICENSE) geçerlidir. Üçüncü taraf bileşenleri kendi lisanslarına tabidir.
+Omnex Deck [MIT Lisansı](LICENSE) ile lisanslanmıştır. Üçüncü taraf bileşenleri kendi lisanslarına tabidir.
