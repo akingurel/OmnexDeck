@@ -131,3 +131,7 @@ Daha fazlası: [güncel durum](PROJECT-STATUS.md) · [API](docs/studio-api.md) �
 ## Kullanılan projeler
 
 [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0), [.NET](https://github.com/dotnet) ve [Kotlin](https://github.com/JetBrains/kotlin) (Apache-2.0). Omnex Deck'in Spotify ile resmî bir bağı yoktur.
+
+## Lisans
+
+© 2026 akingurel. Tüm hakları saklıdır. Omnex Deck’in özgün kodu, belgeleri ve görsel varlıkları için [kullanım koşulları](LICENSE) geçerlidir. Üçüncü taraf bileşenleri kendi lisanslarına tabidir.
